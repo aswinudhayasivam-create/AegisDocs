@@ -1,6 +1,6 @@
 # ZENITH - AI Application and Document Verification
 
-A Smart India Hackathon prototype by **Team ZENITH**
+A document verification prototype by **Team ZENITH**
 
 **Theme:** Smart Automation &nbsp;|&nbsp; **Category:** Software
 
